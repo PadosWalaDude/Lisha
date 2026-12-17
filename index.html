@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050a07">
+  <title>Archive // 001</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="rose.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <canvas id="matrix-rain" class="matrix-rain" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <aside class="archive-sidebar" aria-label="Archive directory">
+      <div class="sidebar-heading">
+        <span class="sidebar-kicker">SYS.DIR // 0x01</span>
+        <h2>ARCHIVE<br>INDEX</h2>
+      </div>
+      <div class="sidebar-progress">
+        <div class="sidebar-progress-label"><span>RECOVERED</span><span id="archive-count">01 / 16</span></div>
+        <div class="progress-track"><div id="archive-progress" class="progress-fill"></div></div>
+      </div>
+      <nav id="archive-list" class="archive-list" aria-label="Archive directory entries"></nav>
+      <div class="sidebar-footer"><span class="status-dot"></span><span id="directory-status">DIRECTORY ACTIVE</span></div>
+    </aside>
+
+  <main class="terminal">
+    <header class="topbar">
+      <span>ARCHIVE SYSTEM</span>
+      <div class="topbar-right">
+        <span id="record-status">RECORD 001</span>
+        <button type="button" id="settings-open" class="settings-trigger" aria-label="Open system settings" title="System settings">⚙</button>
+      </div>
+    </header>
+
+    <div class="terminal-content">
+      <p class="system-label" id="system-label">
+        SYSTEM INITIALIZED
+      </p>
+
+      <h1 id="page-title">HELLO, LISHA_</h1>
+
+      <section id="introduction"></section>
+
+      <div class="record-info">
+        <span id="record-number">RECORD 001</span>
+        <span id="record-state">AWAITING INPUT</span>
+      </div>
+
+      <p id="page-description" class="description"></p>
+
+      <form id="access-form">
+        <label for="access-key">ENTER ACCESS KEY:</label>
+
+        <div class="input-row">
+          <input
+            type="text"
+            id="access-key"
+            placeholder="..."
+            autocomplete="off"
+            autocapitalize="characters"
+            spellcheck="false"
+            required
+          >
+
+          <button type="submit">VERIFY</button>
+        </div>
+
+        <p id="feedback" aria-live="polite"></p>
+      </form>
+
+      <div class="hint-area">
+        <p class="system-label">NEED ASSISTANCE?</p>
+        <button type="button" id="hint-button" class="secondary-button">
+          ACCESS HINT FILE
+        </button>
+      </div>
+
+      <button type="button" id="return-latest" class="secondary-button return-latest" hidden>RETURN TO LATEST ARCHIVE</button>
+
+      <footer>
+        <span>CONNECTION: LOCAL</span>
+        <span id="footer-record">ARCHIVE 01 / 16</span>
+      </footer>
+    </div>
+  </main>
+  </div>
+
+  <dialog id="hint-dialog">
+    <div class="dialog-content">
+      <p class="system-label">RESTRICTED FILE // HINTS</p>
+
+      <h2>ASSISTANCE REQUESTED</h2>
+
+      <p id="hint-introduction">
+        Information is available.
+      </p>
+
+      <div id="normal-hint" class="hint-box" hidden>
+        <p class="system-label">HINT 01 // INDIRECT</p>
+        <p id="normal-hint-text"></p>
+      </div>
+
+      <div id="explicit-hint" class="hint-box explicit-hint" hidden>
+        <p class="system-label">HINT 02 // DIRECT</p>
+        <p id="explicit-hint-text"></p>
+      </div>
+
+      <div class="dialog-actions">
+        <button type="button" id="reveal-hint">
+          REVEAL HINT
+        </button>
+
+        <button
+          type="button"
+          id="reveal-explicit"
+          class="secondary-button"
+          hidden
+        >
+          REVEAL DIRECT HINT
+        </button>
+
+        <button
+          type="button"
+          id="close-hints"
+          class="secondary-button"
+        >
+          CLOSE FILE
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-content settings-content">
+      <div class="settings-heading">
+        <div>
+          <p class="system-label">SYSTEM CONFIGURATION // LOCAL</p>
+          <h2 id="settings-title">SETTINGS</h2>
+        </div>
+        <button type="button" id="settings-close" class="settings-close secondary-button" aria-label="Close settings">×</button>
+      </div>
+
+      <label class="setting-row setting-toggle" for="setting-master">
+        <span><strong>MASTER AUDIO</strong><small>Silence all system sounds</small></span>
+        <input id="setting-master" type="checkbox" checked>
+      </label>
+      <label class="setting-row setting-toggle" for="setting-ambience">
+        <span><strong>AMBIENCE</strong><small>Electronic hum, clock and heartbeat</small></span>
+        <input id="setting-ambience" type="checkbox" checked>
+      </label>
+      <label class="setting-row setting-toggle" for="setting-effects">
+        <span><strong>SOUND EFFECTS</strong><small>Clicks, access tones and glitches</small></span>
+        <input id="setting-effects" type="checkbox" checked>
+      </label>
+
+      <label class="setting-range" for="setting-ambience-volume">
+        <span>AMBIENCE VOLUME <output id="ambience-volume-value">22%</output></span>
+        <input id="setting-ambience-volume" type="range" min="0" max="100" value="22">
+      </label>
+      <label class="setting-range" for="setting-effects-volume">
+        <span>EFFECTS VOLUME <output id="effects-volume-value">45%</output></span>
+        <input id="setting-effects-volume" type="range" min="0" max="100" value="45">
+      </label>
+
+      <label class="setting-range" for="setting-animation-speed">
+        <span>ANIMATION SPEED</span>
+        <select id="setting-animation-speed">
+          <option value="slow">SLOW</option>
+          <option value="normal" selected>NORMAL</option>
+          <option value="fast">FAST</option>
+        </select>
+      </label>
+
+      <p id="settings-status" class="settings-status" aria-live="polite">SETTINGS SAVED LOCALLY.</p>
+      <div class="dialog-actions settings-actions">
+        <button type="button" id="settings-test-sound">TEST SOUND</button>
+        <button type="button" id="settings-reset" class="secondary-button">RESET DEFAULTS</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
