@@ -34,7 +34,7 @@ const levels = [
       </div>
 
       <p class="intro-copy mission-question">
-        ARE YOU READY FOR THIS MISSION?
+        Kya aap tayyar ho? 🥶🥶
       </p>
     `,
 
