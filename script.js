@@ -63,17 +63,17 @@ const levels = [
   {
     number: 5, password: "pass5", title: "RECORD 005", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
-    normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
+    normalHint: "indirect hint", explicitHint: "direct hint"
   },
   {
     number: 6, password: "pass6", title: "RECORD 006", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
-    normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
+    normalHint: "indirect", explicitHint: "direct"
   },
   {
     number: 7, password: "pass7", title: "RECORD 007", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
-    normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
+    normalHint: "indirect", explicitHint: "direct"
   },
   {
     number: 8, password: "GENIUS", title: "RECORD 008", label: "OBJECT RECOVERY",
