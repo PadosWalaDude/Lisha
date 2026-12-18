@@ -44,10 +44,10 @@ const levels = [
     explicitHint: ""
   },
   {
-    number: 2, password: "LOTUS", title: "RECORD 002", label: "OBJECT RECOVERY",
+    number: 2, password: "ASTER", title: "RECORD 002", label: "OBJECT RECOVERY",
     description: "INITIALIZE RECOVERY SEQUENCE. ENTER THE KEY FOUND IN OBJECT 02.",
-    introduction: "", normalHint: "It blooms. Think of a flower rather than the animal carrying it.",
-    explicitHint: "Name the flower carried by the horse on Gift 2 dumbass."
+    introduction: "", normalHint: "It blooms. Think of whats on the front page and not whats in it",
+    explicitHint: "You gotta name the flower, its a really hard one, rhymes with ester kinda 😭"
   },
   {
     number: 3, password: "COLOUR", title: "RECORD 003", label: "OBJECT RECOVERY",
@@ -61,17 +61,17 @@ const levels = [
     normalHint: "Think of what answer you js put in", explicitHint: "You see the necklaces dawg? yeah js mix red and blue you have your answer"
   },
   {
-    number: 5, password: "CHANGE_ME_05", title: "RECORD 005", label: "OBJECT RECOVERY",
+    number: 5, password: "pass5", title: "RECORD 005", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
     normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
   },
   {
-    number: 6, password: "CHANGE_ME_06", title: "RECORD 006", label: "OBJECT RECOVERY",
+    number: 6, password: "pass6", title: "RECORD 006", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
     normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
   },
   {
-    number: 7, password: "CHANGE_ME_07", title: "RECORD 007", label: "OBJECT RECOVERY",
+    number: 7, password: "pass7", title: "RECORD 007", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
     normalHint: "REPLACE THIS WITH THE INDIRECT HINT.", explicitHint: "REPLACE THIS WITH THE DIRECT HINT."
   },
@@ -86,7 +86,7 @@ const levels = [
     normalHint: "a very well known code. a minute detail too.", explicitHint: "the morse code in the butterfly's wings gng 😭" 
   },
   {
-    number: 10, password: "CHANGE_ME_10", title: "RECORD 010", label: "OBJECT RECOVERY",
+    number: 10, password: "pass10", title: "RECORD 010", label: "OBJECT RECOVERY",
     description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
     normalHint: "Lollipop ko khaana hota h ghurna nahi", explicitHint: "Open up the wrapper gng aint that hard 😭"
   },
