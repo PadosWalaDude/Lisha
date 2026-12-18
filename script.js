@@ -86,9 +86,9 @@ const levels = [
     normalHint: "a very well known code. a minute detail too.", explicitHint: "the morse code in the butterfly's wings gng 😭" 
   },
   {
-    number: 10, password: "pass10", title: "RECORD 010", label: "OBJECT RECOVERY",
-    description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "",
-    normalHint: "Lollipop ko khaana hota h ghurna nahi", explicitHint: "Open up the wrapper gng aint that hard 😭"
+    number: 10, password: "LOVE ME", title: "RECORD 010", label: "OBJECT RECOVERY",
+    description: "A new object has been detected. Recover its hidden message to proceed.", introduction: "Love me or Love me not? [for the puzzle gng no secret intention 😭🙏]",
+    normalHint: "I wonder what youre supposed to do with a flower and a phrase", explicitHint: "You can kinda cheese it btw.. you dont have to pluck the petals"
   },
   {
     number: 11, password: "DISC", title: "RECORD 011", label: "OBJECT RECOVERY",
